@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mishnah Yomi Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="home-screen" class="container">
+        <h1>Mishnah Yomi</h1>
+        <div class="button-stack">
+            <button onclick="openCalendar()">View Calendar Schedule</button>
+            <button onclick="goToSefaria()">Learn Today's Mishnah (Sefaria)</button>
+            <button onclick="openHistory()">History & Background</button>
+        </div>
+    </div>
+
+    <div id="calendar-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('calendar-modal')">&times;</span>
+            <div class="calendar-controls">
+                <button onclick="changeMonth(-1)">&#8249; Prev</button>
+                <h2 id="month-label"></h2>
+                <button onclick="changeMonth(1)">Next &#8250;</button>
+            </div>
+            <div id="calendar-grid" class="calendar-grid"></div>
+        </div>
+    </div>
+
+    <div id="history-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('history-modal')">&times;</span>
+            <h2>History of Mishnah Yomi</h2>
+            <p>The Mishnah Yomi program was proposed by <strong>Rav Hezekiah Daum</strong> and promoted by <strong>Rav Yonah Sztencl</strong> in 1947.</p>
+            <p>The goal was to provide a structured way for Jews worldwide to complete the entire Shisha Sidrei Mishnah by learning just two Mishnayot every single day. This cycle takes approximately 6 years to complete.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
